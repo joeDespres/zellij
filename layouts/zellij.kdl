@@ -1,0 +1,8 @@
+layout {
+    tab split_direction="vertical" {
+        pane focus=false {
+            pane size="30%"
+        }
+        pane focus=true size="70%" 
+    }
+}

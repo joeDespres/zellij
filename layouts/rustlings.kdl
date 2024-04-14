@@ -1,0 +1,12 @@
+layout {
+    pane split_direction="vertical" {
+        pane size="30%" {
+            cwd "~/rustlings"
+            command "rustlings"
+            args "watch"
+        }
+        pane size="70%" {
+            cwd "~/rustlings"
+        }
+    }
+}

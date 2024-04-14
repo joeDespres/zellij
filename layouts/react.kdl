@@ -1,0 +1,21 @@
+layout {
+    tab {
+        pane name="vim config" {
+            cwd "~/.config/nvim/"
+            command "nvim"
+            args "+NvimTree"
+        }
+    }
+    tab {
+        pane name="Host" {
+            cwd "~/react/tic-tac-toe-tut/"
+            command "npm"
+            args "start"
+        }
+    }
+    tab {
+        pane name="React tutorial" {
+            cwd "~/react/tic-tac-toe-tut/"
+        }
+    }
+}

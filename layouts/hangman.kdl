@@ -1,0 +1,44 @@
+layout {
+    tab split_direction="vertical" {
+        pane focus=false {
+            pane size="30%" {
+                cwd "~/rust/hangman"
+                command "bacon"
+                args "run"
+            }
+        }
+        pane focus=true size="70%" {
+            cwd "~/rust/hangman"
+            command "nvim"
+            args "src/main.rs"
+        }
+    }
+    tab split_direction="vertical" {
+        pane focus=false {
+            pane size="30%" {
+                cwd "~/rust/hangman"
+                command "bacon"
+                args "run"
+            }
+        }
+        pane focus=true size="70%" {
+            cwd "~/rust/hangman"
+            command "nvim"
+            args "src/select_word.rs"
+        }
+    }
+    tab split_direction="vertical" {
+        pane focus=false {
+            pane size="30%" {
+                cwd "~/rust/hangman"
+                command "bacon"
+                args "run"
+            }
+        }
+        pane focus=true size="70%" {
+            cwd "~/rust/hangman"
+            command "nvim"
+            args "src/hangman.rs"
+        }
+    }
+}

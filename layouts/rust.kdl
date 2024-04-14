@@ -1,0 +1,14 @@
+layout {
+    tab split_direction="vertical" {
+        pane focus=false {
+           pane size="30%" {
+                cwd "~/.config/zellij/"
+                command "bacon"
+                args "run"
+            }
+        }
+        pane focus=true size="70%" {
+            cwd "~/.config/zellij/"
+        }
+    }
+}

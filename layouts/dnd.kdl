@@ -1,0 +1,19 @@
+layout {
+    cwd "~/react/drag_and_drop/giftgetter/"
+    tab {
+        pane name="Host" {
+            command "npm"
+            args "start"
+        }
+    }
+    tab split_direction="vertical" {
+        pane focus=false {
+            pane size="30%" {
+                cwd "~/react/drag_and_drop/task-app/"
+            }
+        }
+        pane focus=true size="70%" {
+                cwd "~/react/drag_and_drop/task-app/"
+        }
+    }
+}

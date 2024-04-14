@@ -1,0 +1,39 @@
+layout {
+    tab name="DS Boxes" {
+        pane stacked=true {
+            pane {
+                command "zsh"
+                args "/usr/local/bin/ds_box_ssh_103"
+                name "DS Box 103"
+            }
+            pane {
+                command "zsh"
+                args "/usr/local/bin/ds_box_ssh_126"
+                name "DS Box 126"
+            }
+            pane {
+                command "zsh"
+                args "/usr/local/bin/ds_box_ssh_14"
+                name "DS Box 14"
+            }
+        }
+    }
+    tab {
+        pane split_direction="vertical" {
+            pane split_direction="horizontal" {
+                pane name="Engineering Infrastructure" {
+                    cwd "~/eng-infra/data-science-dev-ecs/"
+                }
+                pane name="Management Console" {
+                    cwd "~/managementConsole/"
+                }
+                pane name="Local Development" {
+                    cwd "~/local-dev/"
+                }
+            }
+            pane name="GastrographPackage" focus=true size="70%" {
+                cwd "~/GastrographPackage/"
+            }
+        }
+    }
+}

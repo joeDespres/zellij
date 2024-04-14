@@ -1,0 +1,34 @@
+layout {
+
+    tab {
+        pane name="vim config" {
+            cwd "~/.config/nvim/"
+            command "nvim"
+        }
+    }
+    tab split_direction="vertical" {
+        pane focus=false {
+            pane size="30%" {
+
+            }
+        }
+        pane focus=true size="70%" {
+
+        }
+    }
+    tab split_direction="vertical" {
+        pane focus=false {
+            pane size="30%" {
+
+            }
+        }
+        pane focus=true size="70%" {
+
+        }
+    }
+  tab {
+    pane size=1 borderless=true {
+        plugin location="zellij:compact-bar"
+    }
+  }
+}

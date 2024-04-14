@@ -1,0 +1,30 @@
+layout {
+    tab {
+        pane name="vim config" {
+            cwd "~/.config/nvim/"
+            command "nvim"
+        }
+    }
+    tab {
+        pane name="Host" {
+            cwd "~/react/personal_web/"
+            command "npm"
+            args "start"
+        }
+    }
+    tab {
+        pane name="React" {
+            cwd "~/react/personal_web/"
+        }
+    }
+    tab split_direction="vertical" {
+        pane focus=false {
+            pane size="30%" {
+                cwd "~/react/personal_web/"
+            }
+        }
+        pane focus=true size="70%" {
+            cwd "~/react/personal_web/"
+        }
+    }
+}
