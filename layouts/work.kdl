@@ -2,19 +2,22 @@ layout {
     tab name="DS Boxes" {
         pane stacked=true {
             pane {
-                command "zsh"
-                args "/usr/local/bin/ds_box_ssh_103"
-                name "DS Box 103"
+                name "free"
             }
             pane {
                 command "zsh"
-                args "/usr/local/bin/ds_box_ssh_126"
-                name "DS Box 126"
+                args "/usr/local/bin/ds_box_ssh_102"
+                name "Box 1 102"
             }
             pane {
                 command "zsh"
-                args "/usr/local/bin/ds_box_ssh_14"
-                name "DS Box 14"
+                args "/usr/local/bin/ds_box_ssh_94"
+                name "Box 2 94"
+            }
+            pane {
+                command "zsh"
+                args "/usr/local/bin/ds_box_ssh_148"
+                name "Box 3 148"
             }
         }
     }
